@@ -2,5 +2,7 @@
 </script>
 
 <template>
-  Hello
+  <div>
+    <router-view></router-view>
+  </div>
 </template>
